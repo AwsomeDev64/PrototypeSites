@@ -1,0 +1,8 @@
+Put your files in this folder with these exact names:
+
+logo.png
+shop-1.jpg
+shop-2.jpg
+shop-3.jpg
+
+The page shows them automatically. A light or transparent logo works best on the blue header.
